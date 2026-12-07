@@ -68,6 +68,11 @@ ALTER TABLE public.candidatos ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.vacantes ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.postulaciones ENABLE ROW LEVEL SECURITY;
 
+-- Permisos explícitos para que el rol de servidor (service_role) opere CRUD vía API
+GRANT USAGE ON SCHEMA public TO service_role;
+GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO service_role;
+GRANT ALL PRIVILEGES ON ALL SEQUENCES IN SCHEMA public TO service_role;
+
 -- ==============================================================================
 -- DATOS SEMILLA REALISTAS DE CIUDAD JUÁREZ
 -- ==============================================================================

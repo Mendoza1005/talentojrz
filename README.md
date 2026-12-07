@@ -1,36 +1,25 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TalentoJRZ — Contratación Empresarial en Ciudad Juárez & Foro Laboral
 
-## Getting Started
+Plataforma web full-stack para el proyecto de **Unidad 3: Integración de aplicaciones y bases de datos en la nube**, integrando **Supabase (PostgreSQL — SQL)** y **MongoDB Atlas (NoSQL)** dentro de un mismo sistema seguro.
 
-First, run the development server:
+## Arquitectura Híbrida
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Supabase (PostgreSQL):** Gestión relacional normalizada de `empresas`, `vacantes`, `candidatos` y `postulaciones` (PK, FK, `UNIQUE`, `CHECK` y Row Level Security).
+- **MongoDB Atlas (NoSQL):** Gestión documental flexible de `foro_publicaciones` (etiquetas y comentarios embebidos), `perfiles_extendidos` (habilidades y turnos variables vinculados por `candidato_id_sql`) y `auditoria_eventos`.
+- **Integración 360°:** Vistas unificadas que combinan vacantes/empresas SQL con hilos del foro NoSQL (`empresa_id_sql`), expedientes de candidatos 360° y alta híbrida simultánea en ambas nubes.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Inicio Rápido
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Copia `.env.example` a `.env.local` y configura tus credenciales de Supabase y MongoDB Atlas.
+2. Ejecuta `database/supabase_schema.sql` en el **SQL Editor** de Supabase.
+3. Instala dependencias e inicia el servidor:
+   ```bash
+   npm install
+   npm run dev
+   ```
+4. Inicializa las colecciones de MongoDB Atlas con `npm run seed:mongo` o desde la pestaña **Arquitectura & Seguridad** en `http://localhost:3000`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Documentación
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Documento Técnico completo](docs/DOCUMENTO_TECNICO.md)
+- [Guía de Configuración en la Nube y Despliegue en Vercel](docs/GUIA_CONFIGURACION_Y_DESPLIEGUE.md)

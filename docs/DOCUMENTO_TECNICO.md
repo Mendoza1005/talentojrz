@@ -134,8 +134,8 @@ En toda la interfaz gráfica se muestran etiquetas identificadoras (`Supabase SQ
 
 > **Nota para el estudiante:** Completa esta sección con tus capturas reales antes de exportar a PDF.
 
-- **Repositorio de GitHub:** *(Pegar enlace aquí)*
-- **Aplicación desplegada en la nube (Vercel):** *(Pegar enlace aquí)*
+- **Repositorio de GitHub:** https://github.com/Mendoza1005/talentojrz
+- **Aplicación desplegada en la nube (Vercel):** https://talentojrz.vercel.app/
 - **Capturas de pantalla sugeridas para anexar:**
   1. Dashboard principal mostrando ambos indicadores `Supabase: Online` y `MongoDB Atlas: Online` en la pestaña **Arquitectura & Seguridad**.
   2. Pestaña **Integración 360°** mostrando una empresa de Ciudad Juárez (Supabase) junto con sus hilos del foro (MongoDB) y un registro de **Alta Híbrida Simultánea**.
